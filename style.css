@@ -1,0 +1,15 @@
+td,th,table{
+    text-align: left;
+    border: 1px solid #ccc;
+    border-collapse: collapse;
+}
+td, th{
+    padding: 8px;
+}
+th{
+    font-weight: bold;
+    background-color: #eee;
+}
+.seriy{
+    background-color: #eee;
+}
